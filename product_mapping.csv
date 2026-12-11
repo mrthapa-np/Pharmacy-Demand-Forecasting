@@ -1,0 +1,24 @@
+medicine_name_as_recorded,generic_name,atc_code,therapeutic_group
+ORS Sachet (WHO formula),ORS,A07CA,Rehydration
+ORS Liquid 200ml,ORS,A07CA,Rehydration
+Zinc 20mg Dispersible Tab,Zinc,A12CB01,Rehydration
+Metronidazole 400mg,Metronidazole,J01XD01,Anti-infective GI
+Flagyl 400,Metronidazole,J01XD01,Anti-infective GI
+Ciprofloxacin 500,Ciprofloxacin,J01MA02,Anti-infective GI
+Ciplox 500,Ciprofloxacin,J01MA02,Anti-infective GI
+Paracetamol 500mg,Paracetamol,N02BE01,Fever/Analgesic
+Napa 500,Paracetamol,N02BE01,Fever/Analgesic
+Paracip 500,Paracetamol,N02BE01,Fever/Analgesic
+Calpol 500,Paracetamol,N02BE01,Fever/Analgesic
+Amoxicillin 500 Cap,Amoxicillin,J01CA04,Respiratory
+Mox 500,Amoxicillin,J01CA04,Respiratory
+Azithromycin 500,Azithromycin,J01FA10,Respiratory
+Azithral 500,Azithromycin,J01FA10,Respiratory
+Cetirizine 10mg,Cetirizine,R06AE07,Respiratory
+Cetzine 10,Cetirizine,R06AE07,Respiratory
+Cough Syrup (DXM) 100ml,Cough syrup DXM,R05DA09,Respiratory
+Albendazole 400mg,Albendazole,P02CA03,Low-turnover
+Zentel 400,Albendazole,P02CA03,Low-turnover
+Fluconazole 150mg,Fluconazole,J02AC01,Low-turnover
+Forcan 150,Fluconazole,J02AC01,Low-turnover
+Artemether-Lumefantrine Tab,Artemether-lumefantrine,P01BF01,Low-turnover
